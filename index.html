@@ -21,11 +21,11 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 
-  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1000"
-        imagesrcset="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1000 1000w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1500 1500w"
-        imagesizes="(min-width: 960px) 46vw, 100vw">
+  <link rel="preload" as="image" href="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1920"
+        imagesrcset="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=800 800w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1280 1280w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1920 1920w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=2560 2560w"
+        imagesizes="100vw">
 
   <script>
     /* ativa as animações cedo (evita "piscar"); se main.js não carregar, o conteúdo volta a aparecer */
@@ -38,11 +38,11 @@
     }
     setTimeout(function () { if (!window.__despertarReady) document.documentElement.classList.remove("motion"); }, 2500);
   </script>
-  <link rel="stylesheet" href="css/tokens.css?v=6">
-  <link rel="stylesheet" href="css/base.css?v=6">
-  <link rel="stylesheet" href="css/components.css?v=6">
-  <link rel="stylesheet" href="css/sections.css?v=6">
-  <link rel="stylesheet" href="css/motion.css?v=6">
+  <link rel="stylesheet" href="css/tokens.css?v=7">
+  <link rel="stylesheet" href="css/base.css?v=7">
+  <link rel="stylesheet" href="css/components.css?v=7">
+  <link rel="stylesheet" href="css/sections.css?v=7">
+  <link rel="stylesheet" href="css/motion.css?v=7">
 
   <script type="application/ld+json">
   {
@@ -78,24 +78,15 @@
   <main id="conteudo">
 
     <!-- ============ 1. HERO ============ -->
-    <section class="hero" id="topo" aria-labelledby="hero-title">
+    <section class="hero tone-dark" id="topo" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="true">
+        <img class="hero__img" data-parallax="0.06"
+          src="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1920"
+          srcset="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=800 800w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1280 1280w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=1920 1920w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=72&w=2560 2560w"
+          sizes="100vw"
+          width="1920" height="1280" alt="" fetchpriority="high" decoding="async">
+      </div>
       <div class="hero__grid wrap">
-        <div class="hero__media" aria-hidden="true">
-          <div class="hero__rays"></div>
-          <div class="arch hero__arch" data-hero-arch>
-            <img class="arch__img" data-parallax="0.06"
-              src="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1000"
-              srcset="https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=640 640w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1000 1000w, https://images.unsplash.com/photo-1505028106030-e07ea1bd80c3?auto=format&fit=crop&q=70&w=1500 1500w"
-              sizes="(min-width: 960px) 46vw, 100vw"
-              width="1000" height="1250" alt="" fetchpriority="high" decoding="async">
-          </div>
-          <div class="hero__inset" data-float="-0.1">
-            <img src="https://images.unsplash.com/photo-1768198566219-17af2152bdfb?auto=format&fit=crop&q=70&w=420&h=520"
-                 width="420" height="520" alt="" loading="eager" decoding="async">
-          </div>
-          <svg class="hero__sun" viewBox="0 0 120 120"><circle cx="60" cy="60" r="58" fill="none" stroke="currentColor" stroke-width=".8"/><circle cx="60" cy="60" r="44" fill="none" stroke="currentColor" stroke-width=".8" stroke-dasharray="1 5"/></svg>
-        </div>
-
         <div class="hero__content">
           <p class="hero__brand">
             <span class="visually-hidden">DESPERTAR 2027</span>
@@ -160,8 +151,8 @@
                  sizes="(min-width: 960px) 36vw, 80vw"
                  width="900" height="1100" alt="" loading="lazy" decoding="async">
           </figure>
-          <figure class="arch journey__photo journey__photo--arch" data-reveal="mask">
-            <img data-parallax="0.09" data-parallax-scale class="arch__img" src="https://images.unsplash.com/photo-1612196808827-9ff25cb6137a?auto=format&fit=crop&q=70&w=520&h=700"
+          <figure class="frame journey__photo journey__photo--accent" data-reveal="mask">
+            <img data-parallax="0.09" data-parallax-scale class="frame__img" src="https://images.unsplash.com/photo-1612196808827-9ff25cb6137a?auto=format&fit=crop&q=70&w=520&h=700"
                  width="520" height="700" alt="" loading="lazy" decoding="async">
           </figure>
           <span class="journey__frame" data-float="0.06"></span>
@@ -200,8 +191,8 @@
           <li class="week week--one" data-week>
             <div class="week__media" aria-hidden="true">
               <span class="week__tint" data-float="0.1"></span>
-              <figure class="arch week__img" data-reveal="mask">
-                <img data-parallax="0.07" data-parallax-scale class="arch__img" src="https://images.unsplash.com/photo-1697896254034-393521f6fd6f?auto=format&fit=crop&q=70&w=760&h=950"
+              <figure class="frame week__img" data-reveal="mask">
+                <img data-parallax="0.07" data-parallax-scale class="frame__img" src="https://images.unsplash.com/photo-1697896254034-393521f6fd6f?auto=format&fit=crop&q=70&w=760&h=950"
                      srcset="https://images.unsplash.com/photo-1697896254034-393521f6fd6f?auto=format&fit=crop&q=70&w=480&h=600 480w, https://images.unsplash.com/photo-1697896254034-393521f6fd6f?auto=format&fit=crop&q=70&w=760&h=950 760w"
                      sizes="(min-width: 960px) 30vw, 86vw"
                      width="760" height="950" alt="" loading="lazy" decoding="async">
@@ -236,8 +227,8 @@
           <li class="week week--three" data-week>
             <div class="week__media" aria-hidden="true">
               <span class="week__tint" data-float="0.1"></span>
-              <figure class="arch week__img" data-reveal="mask">
-                <img data-parallax="0.07" data-parallax-scale class="arch__img" src="https://images.unsplash.com/photo-1764684829774-5cd4d21dab5a?auto=format&fit=crop&q=70&w=760&h=950"
+              <figure class="frame week__img" data-reveal="mask">
+                <img data-parallax="0.07" data-parallax-scale class="frame__img" src="https://images.unsplash.com/photo-1764684829774-5cd4d21dab5a?auto=format&fit=crop&q=70&w=760&h=950"
                      srcset="https://images.unsplash.com/photo-1764684829774-5cd4d21dab5a?auto=format&fit=crop&q=70&w=480&h=600 480w, https://images.unsplash.com/photo-1764684829774-5cd4d21dab5a?auto=format&fit=crop&q=70&w=760&h=950 760w"
                      sizes="(min-width: 960px) 30vw, 86vw"
                      width="760" height="950" alt="" loading="lazy" decoding="async">
@@ -390,8 +381,8 @@
     <section class="audience" aria-labelledby="audience-title">
       <div class="audience__grid wrap">
         <div class="audience__media" aria-hidden="true">
-          <figure class="arch audience__img" data-reveal="mask">
-            <img data-parallax="0.06" data-parallax-scale class="arch__img" src="https://images.unsplash.com/photo-1552838671-0e948f9f69b5?auto=format&fit=crop&q=70&w=820&h=1060"
+          <figure class="frame audience__img" data-reveal="mask">
+            <img data-parallax="0.06" data-parallax-scale class="frame__img" src="https://images.unsplash.com/photo-1552838671-0e948f9f69b5?auto=format&fit=crop&q=70&w=820&h=1060"
                  srcset="https://images.unsplash.com/photo-1552838671-0e948f9f69b5?auto=format&fit=crop&q=70&w=520&h=672 520w, https://images.unsplash.com/photo-1552838671-0e948f9f69b5?auto=format&fit=crop&q=70&w=820&h=1060 820w"
                  sizes="(min-width: 960px) 34vw, 86vw"
                  width="820" height="1060" alt="" loading="lazy" decoding="async">
@@ -465,7 +456,7 @@
     <section class="offer" id="oferta" aria-labelledby="offer-title">
       <div class="offer__rays" aria-hidden="true"></div>
       <div class="wrap">
-        <div class="offer__portal tone-dark" data-reveal>
+        <div class="offer__card tone-dark" data-reveal>
           <svg class="offer__mark" viewBox="0 0 32 40" aria-hidden="true"><path d="M3 39V16a13 13 0 0 1 26 0v23" fill="none" stroke="currentColor" stroke-width="1.2"/><circle cx="16" cy="25" r="4.2" fill="none" stroke="currentColor" stroke-width="1.2"/><path d="M16 14.5v3.2M8.6 25H5.8M26.2 25h-2.8M10.6 19.6l-2-2M21.4 19.6l2-2" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"/></svg>
           <h2 class="offer__title" id="offer-title"><span class="offer__brand" data-anim="chars">Despertar <span class="offer__year">2027</span></span><span class="visually-hidden">. </span><span class="offer__sub">Sua jornada começa aqui!</span></h2>
 
@@ -526,7 +517,7 @@
     <a class="btn btn--primary btn--sm" href="#oferta" data-checkout tabindex="-1">Quero viver essa experiência</a>
   </div>
 
-  <script src="js/config.js?v=6"></script>
-  <script src="js/main.js?v=6" defer></script>
+  <script src="js/config.js?v=7"></script>
+  <script src="js/main.js?v=7" defer></script>
 </body>
 </html>
