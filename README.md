@@ -17,7 +17,7 @@ Página estática (HTML + CSS + JS, sem build). Funciona em qualquer hospedagem
 
 ## Publicação automática
 
-Cada push na `main` publica a página na Hostinger (pasta `domains/cristinadacostaterapeuta.com.br/public_html/despertar-2027/`)
+Cada push na `main` publica a página na Hostinger (pasta `public_html/despertar-2027/`)
 pelo workflow `.github/workflows/deploy-hostinger.yml`. Ele precisa dos segredos
 `FTP_SERVER`, `FTP_USERNAME` e `FTP_PASSWORD` em Settings > Secrets and variables > Actions.
 Sem eles, o workflow só avisa e não publica nada.
