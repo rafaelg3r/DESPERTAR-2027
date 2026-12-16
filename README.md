@@ -11,7 +11,9 @@ Página estática (HTML + CSS + JS, sem build). Funciona em qualquer hospedagem
 2. **Rodapé** — em `js/config.js`, preencha `footerLinks` (termos, privacidade, contato).
    Os dados da empresa (razão social, CNPJ etc.) entram no rodapé do `index.html`,
    no comentário indicado.
-3. **Domínio** — ajuste a tag `<link rel="canonical">` no `index.html` para a URL final.
+3. **Domínio** — a página é publicada em `https://cristinadacostaterapeuta.com.br/despertar-2027/`
+   (pasta `public_html/despertar-2027` na Hostinger). Se mudar o endereço, ajuste
+   `<link rel="canonical">` e `og:url` no `index.html`.
 
 ## Estrutura
 
