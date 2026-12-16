@@ -38,9 +38,9 @@ assets/favicon.svg    ícone
 
 ## Imagens
 
-As fotografias vêm da Unsplash (licença Unsplash, uso comercial gratuito) e são
-servidas já otimizadas pela CDN da Unsplash (`auto=format`, tamanhos responsivos).
-Para usar fotos próprias, troque as URLs `images.unsplash.com/...` no `index.html`.
+As fotos principais (capa, três semanas, capa do áudio e convite final) ficam em `assets/img/`
+e sobem junto com a página. As demais ainda vêm da Unsplash (licença Unsplash).
+Para trocar uma foto, substitua o arquivo em `assets/img/` (mesmo nome) e aumente o `?v=`.
 
 ## Testar localmente
 
