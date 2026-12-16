@@ -117,8 +117,8 @@
 .calm [data-reveal="mask"].is-in > img { opacity: 1; }
 .calm [data-reveal="mask"] { filter: none; }
 .calm .hero__inset { transform: rotate(-3deg) !important; }
-.calm [data-hero-arch] { clip-path: none; }
-.calm [data-hero-arch] .arch__img { scale: 1; }
+.calm .hero__bg { opacity: 1; }
+.calm .hero__bg .hero__img { scale: 1; }
 .calm .hero__word .char { filter: none; transform: none; }
 .calm .practices li { translate: none; }
 .calm .btn::after { display: none; }
