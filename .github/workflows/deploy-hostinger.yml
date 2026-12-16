@@ -5,7 +5,7 @@
 #              FTP_USERNAME
 #              FTP_PASSWORD
 #   Variáveis (opcionais):
-#              FTP_SERVER_DIR  pasta de destino no FTP (padrão: public_html/despertar-2027/)
+#              FTP_SERVER_DIR  pasta de destino no FTP (padrão: domains/cristinadacostaterapeuta.com.br/public_html/despertar-2027/)
 #              FTP_PROTOCOL    ftps (padrão) ou ftp
 name: Publicar na Hostinger
 
@@ -40,7 +40,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
           local-dir: ./
-          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/despertar-2027/' }}
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'domains/cristinadacostaterapeuta.com.br/public_html/despertar-2027/' }}
           exclude: |
             **/.git*
             **/.git*/**
