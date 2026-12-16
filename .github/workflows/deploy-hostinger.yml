@@ -1,0 +1,49 @@
+# Publica esta página em cristinadacostaterapeuta.com.br/despertar-2027/ a cada push na main.
+#
+# Configuração (uma vez), em Settings > Secrets and variables > Actions:
+#   Secrets:   FTP_SERVER   (ex.: ftp.cristinadacostaterapeuta.com.br ou o IP do hPanel)
+#              FTP_USERNAME
+#              FTP_PASSWORD
+#   Variáveis (opcionais):
+#              FTP_SERVER_DIR  pasta de destino no FTP (padrão: public_html/despertar-2027/)
+#              FTP_PROTOCOL    ftps (padrão) ou ftp
+name: Publicar na Hostinger
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy-hostinger
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      FTP_SERVER: ${{ secrets.FTP_SERVER }}
+    steps:
+      - name: Aviso se o FTP ainda não foi configurado
+        if: env.FTP_SERVER == ''
+        run: echo "::notice::Segredos FTP_SERVER, FTP_USERNAME e FTP_PASSWORD ainda não configurados. Nada foi publicado."
+
+      - uses: actions/checkout@v4
+        if: env.FTP_SERVER != ''
+
+      - name: Enviar para a Hostinger
+        if: env.FTP_SERVER != ''
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.5
+        with:
+          server: ${{ secrets.FTP_SERVER }}
+          username: ${{ secrets.FTP_USERNAME }}
+          password: ${{ secrets.FTP_PASSWORD }}
+          protocol: ${{ vars.FTP_PROTOCOL || 'ftps' }}
+          local-dir: ./
+          server-dir: ${{ vars.FTP_SERVER_DIR || 'public_html/despertar-2027/' }}
+          exclude: |
+            **/.git*
+            **/.git*/**
+            .github/**
+            README.md
+            launch.json

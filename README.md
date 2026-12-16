@@ -15,6 +15,13 @@ Página estática (HTML + CSS + JS, sem build). Funciona em qualquer hospedagem
    (pasta `public_html/despertar-2027` na Hostinger). Se mudar o endereço, ajuste
    `<link rel="canonical">` e `og:url` no `index.html`.
 
+## Publicação automática
+
+Cada push na `main` publica a página na Hostinger (pasta `public_html/despertar-2027/`)
+pelo workflow `.github/workflows/deploy-hostinger.yml`. Ele precisa dos segredos
+`FTP_SERVER`, `FTP_USERNAME` e `FTP_PASSWORD` em Settings > Secrets and variables > Actions.
+Sem eles, o workflow só avisa e não publica nada.
+
 ## Estrutura
 
 ```
